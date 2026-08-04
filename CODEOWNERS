@@ -1,0 +1,4 @@
+* @salvodavie, @salvopractice
+*.js @salvopractice
+docs/* @salvopractice
+/docs/myfile.js 
